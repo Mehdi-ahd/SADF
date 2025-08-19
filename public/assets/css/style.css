@@ -1,0 +1,31 @@
+/* Style pour limiter la largeur du conteneur et arrondir les bords */
+body{
+    font-family: Arial, sans-serif;
+}
+.form-container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.readme-content h1, .readme-content h2 {
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
+.readme-content ul {
+    padding-left: 1.5rem;
+}
+.readme-content code {
+    background: #f8f9fa;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+}
+.readme-content pre {
+    background: #f0f0f0;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+}
